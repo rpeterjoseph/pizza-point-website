@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+@theme {
+  /* Point Red */
+  --color-red-50: #fef3f2;
+  --color-red-100: #ffe4e2;
+  --color-red-200: #fecdca;
+  --color-red-300: #fca5a1;
+  --color-red-400: #ef6e68;
+  --color-red-500: #d7392f;
+  --color-red-600: #c02c23;
+  --color-red-700: #a0231a;
+  --color-red-800: #841e17;
+  --color-red-900: #6d1e18;
+  --color-red-950: #3c0b08;
+
+  /* Charcoal */
+  --color-charcoal-50: #f7f7f7;
+  --color-charcoal-100: #ececec;
+  --color-charcoal-200: #d9d9d9;
+  --color-charcoal-300: #bcbcbc;
+  --color-charcoal-400: #989898;
+  --color-charcoal-500: #767676;
+  --color-charcoal-600: #5e5e5e;
+  --color-charcoal-700: #444444;
+  --color-charcoal-800: #333333;
+  --color-charcoal-900: #222222;
+  --color-charcoal-950: #111111;
+
+  /* Pizza Box Cream */
+  --color-cream-50: #fdfcfa;
+  --color-cream-100: #fbf8f2;
+  --color-cream-200: #f2ede3;
+  --color-cream-300: #e8e0d0;
+  --color-cream-400: #d9cdb7;
+  --color-cream-500: #c7b89e;
+  --color-cream-600: #b09f83;
+  --color-cream-700: #938267;
+  --color-cream-800: #786a54;
+  --color-cream-900: #615647;
+
+  /* Olive */
+  --color-olive-50: #f3f5f1;
+  --color-olive-100: #e3e8de;
+  --color-olive-200: #c7d1bf;
+  --color-olive-300: #a2b197;
+  --color-olive-400: #809072;
+  --color-olive-500: #6d7a61;
+  --color-olive-600: #57634e;
+  --color-olive-700: #46503f;
+  --color-olive-800: #393f34;
+  --color-olive-900: #2f342b;
+  --color-olive-950: #181c15;
+
+  /* Warm Taupe */
+  --color-taupe-50: #f9f8f6;
+  --color-taupe-100: #f1eeea;
+  --color-taupe-200: #e3ddd5;
+  --color-taupe-300: #d0c7bb;
+  --color-taupe-400: #b7a897;
+  --color-taupe-500: #a39280;
+  --color-taupe-600: #8f7c6b;
+  --color-taupe-700: #786759;
+  --color-taupe-800: #63564b;
+  --color-taupe-900: #52463e;
+
+  --font-retro: var(--font-fraunces);
+  --font-heading: var(--font-barlow-condensed);
+  --font-sans: var(--font-barlow);
+}
+
+@layer base {
+  html {
+    background-color: #f2ede3;
+  }
+  body {
+    background-color: #f2ede3;
+    color: #444444;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  /* Layout */
+  .page-container {
+    @apply max-w-6xl mx-auto px-5 md:px-8;
+  }
+
+  /* Buttons */
+  .btn-red {
+    @apply inline-flex items-center justify-center gap-2 bg-red-500 text-white px-6 py-3 font-heading font-bold text-sm uppercase tracking-wider hover:bg-red-600 transition-colors;
+  }
+  .btn-red-lg {
+    @apply inline-flex items-center justify-center gap-2 bg-red-500 text-white px-8 py-4 font-heading font-bold text-base uppercase tracking-wider hover:bg-red-600 transition-colors;
+  }
+  .btn-charcoal {
+    @apply inline-flex items-center justify-center gap-2 bg-charcoal-800 text-white px-6 py-3 font-heading font-bold text-sm uppercase tracking-wider hover:bg-charcoal-900 transition-colors;
+  }
+  .btn-outline-white {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-white text-white px-6 py-3 font-heading font-bold text-sm uppercase tracking-wider hover:bg-white hover:text-charcoal-900 transition-colors;
+  }
+  .btn-outline-charcoal {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-charcoal-700 text-charcoal-700 px-6 py-3 font-heading font-bold text-sm uppercase tracking-wider hover:bg-charcoal-700 hover:text-white transition-colors;
+  }
+  .btn-outline-cream {
+    @apply inline-flex items-center justify-center gap-2 border-2 border-cream-300 text-cream-200 px-6 py-3 font-heading font-bold text-sm uppercase tracking-wider hover:bg-cream-200 hover:text-charcoal-900 transition-colors;
+  }
+
+  /* Labels */
+  .section-label {
+    @apply font-heading font-bold text-xs uppercase tracking-[0.22em] text-red-500;
+  }
+  .section-label-light {
+    @apply font-heading font-bold text-xs uppercase tracking-[0.22em] text-cream-400;
+  }
+  .section-label-olive {
+    @apply font-heading font-bold text-xs uppercase tracking-[0.22em] text-olive-300;
+  }
+
+  /* Section titles */
+  .section-title {
+    @apply font-heading font-bold text-charcoal-800 text-4xl md:text-5xl uppercase leading-tight;
+  }
+  .section-title-white {
+    @apply font-heading font-bold text-white text-4xl md:text-5xl uppercase leading-tight;
+  }
+  .section-title-cream {
+    @apply font-heading font-bold text-cream-200 text-4xl md:text-5xl uppercase leading-tight;
+  }
+
+  /* Body */
+  .section-body {
+    @apply font-sans text-charcoal-600 text-base leading-relaxed;
+  }
+
+  /* Menu pills */
+  .menu-pill {
+    @apply font-heading font-bold text-xs uppercase tracking-wider px-4 py-2 border border-charcoal-300 text-charcoal-600 hover:bg-red-500 hover:text-white hover:border-red-500 transition-colors whitespace-nowrap;
+  }
+
+  /* Dividers */
+  .divider-red {
+    @apply border-t-2 border-red-500;
+  }
+  .divider-charcoal {
+    @apply border-t border-charcoal-200;
+  }
+}
